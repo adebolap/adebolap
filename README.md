@@ -1,21 +1,12 @@
-# Hi, I'm Oluwaseun Olufemi Adebola
-- 🔍 Data Quality Analyst | AI & Machine Learning Enthusiast
-- 📍 Belgium
-- 🌐 [LinkedIn](https://linkedin.com/in/seun-adebola)
+# Hi, I'm Seun Adebola
 
-## Pinned Repositories
-### [Data-Quality-Improvement](https://github.com/adebolap/Data-Quality-Improvement)
-- **Description:** A project demonstrating data quality improvement techniques, achieving a 30% increase in data accuracy.
-- **Technologies:** Python, SQL, Power BI
+I'm a BI & Analytics Specialist with a background in supply chain, procurement, and data quality. I build Power BI reporting that helps teams agree on how to measure performance, check the numbers against source data, and decide where to act.
 
-### [AI-Model-Development](https://github.com/adebolap/AI-Model-Development)
-- **Description:** Development of machine learning models for predictive analytics.
-- **Technologies:** Python, TensorFlow, Scikit-Learn
+**Tools:** Power BI, DAX, Power Query, SQL, and SAP BW.
 
-### [Supply-Chain-Optimization](https://github.com/adebolap/Supply-Chain-Optimization)
-- **Description:** Optimization strategies for supply chain management.
-- **Technologies:** R, Excel, Tableau
+## Featured project
 
-### [Financial-Analytics](https://github.com/adebolap/Financial-Analytics)
-- **Description:** Financial data analysis and visualization.
-- **Technologies:** Python, Excel, Power BI
+[Document redaction prototype](https://github.com/adebolap/Portfolio/tree/main/drive-data-stripper)  
+A local Python tool for reviewing and removing selected file metadata or replacing sensitive text with placeholders before sharing a document.
+
+[LinkedIn](https://linkedin.com/in/seun-adebola) · [Portfolio](https://github.com/adebolap/Portfolio)
